@@ -539,7 +539,7 @@ Agent behavior is defined in `core/agents/`:
 ## Links
 
 - [SINT Manifesto](docs/) — architecture philosophy
-- [AGENTS.MD](AGENTS.MD) — operational invariants
+- [AGENTS.MD](core/skills/AGENTS.MD) — operational invariants
 - [OpenCode](https://opencode.ai) — primary runtime
 
 ## Contributing
